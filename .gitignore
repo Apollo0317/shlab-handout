@@ -1,0 +1,18 @@
+# 编译产物
+*.o
+tsh
+tshref
+myspin
+mystop
+myint
+mysplit
+
+# 编辑器临时文件
+*~
+*.swp
+
+# 编译数据库
+compile_commands.json
+
+# （可选）运行时生成的 trace 文件
+# trace*.txt
