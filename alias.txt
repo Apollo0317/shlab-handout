@@ -1,0 +1,6 @@
+ls /bin/ls
+ps /bin/ps
+pip /bin/pip
+mkdir /bin/mkdir
+rm /bin/rm
+git /bin/git
